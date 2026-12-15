@@ -2,5 +2,4 @@
 printf("ait");
 printf("ckm");
 
-this is lab
 
